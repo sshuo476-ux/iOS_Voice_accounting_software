@@ -160,14 +160,6 @@ Destination: My Mac 或 iPhone Simulator
 5. AI 返回账目草稿后，可以编辑金额、标题、分类、时间。
 6. 点击“统一保存”，账目会进入今日记录。
 
-## 注意事项
-
-- `.env` 中包含敏感密钥，不要提交到 GitHub。
-- 当前客户端默认请求地址是 `http://127.0.0.1:5000`。
-- 如果使用 iPhone 真机运行，`127.0.0.1` 指的是手机本机，需要改成电脑的局域网 IP。
-- 如果 Supabase bucket 是私有的，AI 可能无法通过公开 URL 读取音频，需要改用 signed URL。
-- macOS 运行时需要允许麦克风权限，项目已配置 audio input entitlement。
-
 ## 后续计划
 
 - 将后端代码整理进同一个仓库。
